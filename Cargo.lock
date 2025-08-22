@@ -43,7 +43,7 @@ dependencies = [
 [[package]]
 name = "kurbo"
 version = "0.11.3"
-source = "git+https://github.com/grebmeg/kurbo.git?rev=11e06c506ee11dc56f8444f173e642633edec59c#11e06c506ee11dc56f8444f173e642633edec59c"
+source = "git+https://github.com/grebmeg/kurbo.git?rev=bf71b406877920fdb2d996079f71adc71e332764#bf71b406877920fdb2d996079f71adc71e332764"
 dependencies = [
  "arrayvec",
  "euclid",
